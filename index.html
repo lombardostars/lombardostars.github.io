@@ -52,10 +52,8 @@
       text-decoration: none;
       border-radius: 14px;
       box-shadow: 0 8px 24px rgba(200, 150, 62, 0.35);
-      transition: transform 0.15s ease;
       margin-bottom: 12px;
     }
-    .btn-main:active { transform: scale(0.98); }
     .btn-sec {
       display: block;
       width: 100%;
@@ -67,7 +65,14 @@
       font-size: 14px;
       text-decoration: none;
       border-radius: 14px;
-      margin-bottom: 20px;
+      margin-bottom: 16px;
+    }
+    .fallback {
+      display: block;
+      margin-bottom: 18px;
+      color: #c8963e;
+      font-size: 13px;
+      text-decoration: underline;
     }
     .hint {
       background: rgba(255, 255, 255, 0.04);
@@ -86,12 +91,16 @@
     <h1>LOMBARDOSTARS</h1>
     <p class="sub">Все полные выпуски и развязки из TikTok доступны по 3-значному коду в нашем Telegram-боте 👇</p>
 
-    <a href="tg://resolve?domain=lombardostarsbot" onclick="setTimeout(function(){ window.location.href='https://t.me'; }, 400);" class="btn-main">
+    <a href="tg://resolve?domain=lombardostarsbot" class="btn-main">
       🎬 ОТКРЫТЬ БОТА (@lombardostarsbot)
     </a>
 
-    <a href="https://t.me" class="btn-sec">
+    <a href="tg://resolve?domain=lombardostars" class="btn-sec">
       📢 Основной канал Lombardostars
+    </a>
+
+    <a href="https://t.me" class="fallback">
+      Если кнопка выше не сработала — открыть через браузер ↗
     </a>
 
     <div class="hint">
@@ -100,3 +109,5 @@
   </div>
 </body>
 </html>
+
+ 
